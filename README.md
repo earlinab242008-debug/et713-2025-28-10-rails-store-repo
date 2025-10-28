@@ -1,0 +1,1 @@
+# et713-2025-28-10-rails-store-repo
